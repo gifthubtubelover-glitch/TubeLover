@@ -40,12 +40,13 @@ Click the Apple menu  → **About This Mac**.
 
 ## Install (all macOS versions)
 
-1. Download `install.sh` from this page.
+1. Download `install.sh` from the **[latest release](https://github.com/gifthubtubelover-glitch/TubeLover/releases/latest)** (under **Assets**). It will be saved to your **Downloads** folder.
 2. Open **Terminal** (`Cmd + Space`, type `Terminal`, press Enter).
 3. Run:
    ```bash
    bash ~/Downloads/install.sh
    ```
+   (If you downloaded it more than once, your Mac may have named it `install (1).sh` — delete the old copies and download it again.)
 4. If a window asks you to install the **Command Line Tools**, click **Install**, wait for it to finish, then run the command again.
 5. TubeLover is installed in your **Applications** folder and opens automatically.
 
