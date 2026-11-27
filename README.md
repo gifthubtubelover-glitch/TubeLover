@@ -1,6 +1,6 @@
 # TubeLover
 
-A lightweight YouTube window for macOS — like the YouTube app on your phone, but on your Mac.
+A lightweight macOS app for watching YouTube — it works much like the app on your iPhone, but on your Mac.
 It also has a built-in **● Record** button that captures the video **with its sound** and saves it to your Desktop.
 
 > ⚠️ **Compatibility:** TubeLover was built and tested on **macOS 12 Monterey**.
